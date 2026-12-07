@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Shriyansh Online and Xerox Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <div class="brand-left">
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+                    <span>☰</span>
+                </button>
+                <a href="index.html" class="brand-name">Shriyansh Online and Xerox Centre</a>
+            </div>
+            <nav id="nav-menu" class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>Contact &amp; Visit Our Store</h1>
+                <p>Get in touch with Ashish Dubey or visit us at Vasantrao Naik Square.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-grid">
+                
+                <div class="card contact-info-card">
+                    <h2>Store Information</h2>
+                    <p><strong>Proprietor:</strong> Ashish Dubey</p>
+                    <p><strong>Address:</strong> Vasantrao Naik Square, near Tukarambapu Temple</p>
+                    <p><strong>Phone:</strong> <a href="tel:9423131430">9423131430</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:shriyanshxerox@gmail.com">shriyanshxerox@gmail.com</a></p>
+                    <p><strong>Timing:</strong> 9:30 AM to 8:30 PM (Monday to Sunday)</p>
+                </div>
+
+                <div class="card contact-form-card">
+                    <h2>Send Us an Inquiry</h2>
+                    <p>Fill out the form below and we will get back to you promptly.</p>
+                    
+                    <form id="inquiry-form" action="mailto:shriyanshxerox@gmail.com" method="post" enctype="text/plain">
+                        
+                        <div class="form-group">
+                            <label for="fullname">Your Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="yourname@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="number" id="phone" name="phone" required placeholder="9423131430">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Inquiry Type <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="inquiry_type" value="CSC & Banking" checked> CSC &amp; Banking</label>
+                                <label><input type="radio" name="inquiry_type" value="Xerox & Stamps"> Xerox &amp; Stamps</label>
+                                <label><input type="radio" name="inquiry_type" value="Stationery & General"> Stationery &amp; General</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message Details <span class="required">*</span></label>
+                            <input type="text" id="message" name="message" required minlength="5" placeholder="Write your inquiry or requirements here...">
+                        </div>
+
+                        <div id="form-feedback" class="form-feedback"></div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+                            <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Shriyansh Online and Xerox Centre</h3>
+                <p>Serving the community with pride for 26 years.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p>Vasantrao Naik Square, near Tukarambapu Temple</p>
+                <p>Phone: 9423131430</p>
+                <p>Email: shriyanshxerox@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shriyansh Online and Xerox Centre. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
